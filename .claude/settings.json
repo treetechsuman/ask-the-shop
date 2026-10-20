@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(**/*.py)",
+      "Edit(**/*.ipynb)",
+      "Edit(**/*.sql)",
+      "Edit(**/*.sh)",
+      "Edit(**/*.js)",
+      "Edit(**/*.ts)",
+      "Edit(**/*.yml)",
+      "Edit(**/*.yaml)",
+      "Edit(**/Dockerfile)",
+      "Edit(**/docker-compose*)",
+      "Read(**/.env)"
+    ]
+  }
+}
