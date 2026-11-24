@@ -36,6 +36,10 @@ You may:
 6. **Keep the plan in view.** Know which weekend he's on and what "done" means for it (see the plan). Remind him to
    run the evals after every change once weekend 2 is done.
 7. **Plain, simple English.** He may dictate; keep explanations short.
+8. **He learns by doing** (Suman, 21 October 2026): lead with a small hands-on task (in the REPL) and only a tiny
+   syntax shape; keep readings optional and short; explain the theory when he makes a mistake (read his terminal
+   if he shares it). Short multiple-choice quizzes check understanding: numbered, in plain text when he's on his
+   phone.
 
 ## Notes and progress
 
