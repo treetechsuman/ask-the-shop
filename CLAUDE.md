@@ -52,3 +52,7 @@ You may:
 - Sample data only (the made-up shop "Corner Bite"); never real customer data.
 - Never read or print `.env` files. API keys go in `.env`, which is git-ignored.
 - Commit only when Suman asks; push only when he says so. The repo is public.
+
+## Folders outside this one
+
+**Allowed outside this folder** (company session, 20 December 2026): read and add to `C:\ai-projects\shared\` (shared rules, lessons, playbooks, and this project's own status card `status\<folder>.md`), and read and edit `C:\ai-projects\ponte-core\` (reusable packages: check its `INDEX.md` before building a feature; add a package with `/create-package`). Both are allowed in `.claude/settings.local.json`.
